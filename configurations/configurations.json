@@ -141,7 +141,7 @@
         },
         {
             "name": "CA-SFU-T2",
-            "file": "canada",
+            "file": "SFU",
             "url": "lcg-adm1.sfu.computecanada.ca",
             "active": true,
             "local": false,

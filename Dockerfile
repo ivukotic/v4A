@@ -10,9 +10,13 @@ ENV BUILD_DATE=${BUILD_DATE}
 
 USER root
 
-# debian version
+# debian version; upgrade pulls in security fixes for packages in the base image
 RUN DEBIAN_FRONTEND=noninteractive apt-get update \
-    && DEBIAN_FRONTEND=noninteractive apt-get -y install curl jq procps iproute2 \
+    && DEBIAN_FRONTEND=noninteractive apt-get -y upgrade \
+    && DEBIAN_FRONTEND=noninteractive apt-get -y install --no-install-recommends curl jq procps iproute2 \
+    && DEBIAN_FRONTEND=noninteractive apt-get -y purge varnish-otel \
+    && DEBIAN_FRONTEND=noninteractive apt-get -y autoremove \
+    && apt-get clean \
     && rm -rf /var/lib/apt/lists/*
 
 # vim 
