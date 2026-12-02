@@ -3,16 +3,12 @@ import std;
 import dynamic;
 import directors;
 
-backend bnl_1 {
-    .host = "192.12.15.180";
+backend bnl {
+    .host = "cvmfs.sdcc.bnl.gov";
     .port = "8000";
 }
 backend fermilab_1 {
     .host = "131.225.189.138";
-    .port = "8000";
-}
-backend bnl_2 {
-    .host = "192.12.15.179";
     .port = "8000";
 }
 backend cern_1 {
@@ -26,15 +22,12 @@ sub vcl_recv {
         return (pipe);
     }
     if (req.restarts == 0) {
-        set req.backend_hint = bnl_1;
+        set req.backend_hint = bnl;
     }
     if (req.restarts == 1) {
         set req.backend_hint = fermilab_1;
     }
     if (req.restarts == 2) {
-        set req.backend_hint = bnl_2;
-    }
-    if (req.restarts == 3) {
         set req.backend_hint = cern_1;
     }
 }

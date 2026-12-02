@@ -11,12 +11,8 @@
         .host = "cvmfs-srv.fnal.gov";
         .port = "8000";
     }
-    backend bnl_1 {
-        .host = "192.12.15.239";
-        .port = "8000";
-    }
-    backend bnl_2 {
-        .host = "192.12.15.244";
+    backend bnl {
+        .host = "cvmfs.sdcc.bnl.gov";
         .port = "8000";
     }
     backend cern_1 {
@@ -40,15 +36,12 @@
             set req.backend_hint = fermilab;
         }
         if (req.restarts == 2) {
-            set req.backend_hint = bnl_1;
+            set req.backend_hint = bnl;
         }
         if (req.restarts == 3) {
-            set req.backend_hint = bnl_2;
-        }
-        if (req.restarts == 4) {
             set req.backend_hint = cern_1;
         }
-        if (req.restarts == 5) {
+        if (req.restarts == 4) {
             set req.backend_hint = local_squid;
         }
     }
