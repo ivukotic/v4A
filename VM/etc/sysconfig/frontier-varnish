@@ -1,7 +1,7 @@
 # varnish
 SITE=XXX
-INSTANCE=01
-VARNISH_TRANSIENT_MEM=500M
+INSTANCE=frontier-01
+VARNISH_TRANSIENT_MEM=100M
 VARNISH_MEM=8G
 VARNISH_PORT=6082
 FRONTIER_CONF=https://raw.githubusercontent.com/ivukotic/v4A/frontier/configurations

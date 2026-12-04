@@ -62,7 +62,6 @@ while true; do
 
             varnishadm vcl.load $nfile /tmp/$nfile.vcl && varnishadm vcl.use $nfile && current_version="$nfile"
         fi
-
     fi
 
     # Sleep for 1 minute

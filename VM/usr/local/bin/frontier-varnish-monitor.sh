@@ -9,10 +9,10 @@ fi
 # infinite loop that repeats every 5 seconds
 while true; do
 
-  data=$(varnishstat -j -X "VBE.boot.*.happy" -X "WAITER*" -X "LCK*" -X "MEM*" -X "SMA.*c_*" -X "MGT*")
+  data=$(varnishstat -j -X "VBE.*.happy" -X "WAITER*" -X "LCK*" -X "MEM*" -X "SMA.*c_*" -X "MGT*")
   fdata=$(echo "$data" | jq '.counters |= with_entries(.value = .value["value"])')
   fdatb=$(echo "$fdata" | jq '.counters as $c | del(.counters) + $c')
-  jsn=$(echo "$fdatb" | jq --arg INST "$INSTANCE" --arg SITE "$SITE" '. += { kind: "frontier", instance: $INST, site: $SITE }')
+  jsn=$(echo "$fdatb" | jq --arg INST "$INSTANCE" --arg SITE "$SITE" --arg VER "$BUILD_DATE" '. += { kind: "frontier", instance: $INST, site: $SITE, ver: $VER }')
 
   timeout 2 curl --request POST -s -q -L -k -o /dev/null \
   --url "$URL_ML" \
