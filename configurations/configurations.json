@@ -194,23 +194,6 @@
             ]
         },
         {
-            "name": "ucsc",
-            "url": "fiona8.ucsc.edu",
-            "active": false,
-            "local": false,
-            "in_CDN": false,
-            "responsible": {
-                "name": "Ilija Vukotic",
-                "email": "ivukotic@uchicago.edu"
-            },
-            "file": "neo_frontier_F2",
-            "instances": [
-                {
-                    "name": "ucsc-1f"
-                }
-            ]
-        },
-        {
             "name": "NET2",
             "active": true,
             "local": true,

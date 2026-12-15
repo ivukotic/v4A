@@ -97,18 +97,6 @@
         }
     },
     {
-        "url": "fiona8.ucsc.edu",
-        "site": "uscs",
-        "instance": "uscs-1f",
-        "active": true,
-        "local": false,
-        "in_CDN": true,
-        "responsible": {
-            "name": "Ilija Vukotic",
-            "email": "ivukotic@uchicago.edu"
-        }
-    },
-    {
         "url": "fiona.offn.oscer.ou.edu",
         "site": "OU",
         "instance": "ou-1f",

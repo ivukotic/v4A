@@ -115,7 +115,6 @@ Panda jobs report time it took to access conditions data (dbtime), and the amoun
 | NRP |            | AGLT2/MSU | frontier-01 | <http://msu-nrp.aglt2.org:6082> | No |
 | NRP | us-east    | NET2/mghpcc | NET2-2f | <http://gpu-13.nrp.mghpcc.org:6082>  | No |
 | NRP |            | OU/oscer | ou-1f | <http://fiona.offn.oscer.ou.edu:6082> | No |
-| NRP | us-west    | WT2/ucsc | ucsc-1f | <http://fiona8.ucsc.edu:6082> | No |
 | [UC-AF](https://github.com/maniaclab/flux_apps) |          | MWT2 | frontier-uc-01 | <http://v4a.mwt2.org:6082> | No |
 | ROMA1 |  | INFN-ROMA1 | v4f-1   | <http://cmsrm-svc-02.roma1.infn.it:6082> | No |
 | ROMA1 | it | INFN-ROMA1 | v4f-2   | <http://cmsrm-svc-01.roma1.infn.it:6082> | No |
