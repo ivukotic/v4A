@@ -18,7 +18,7 @@
     sub vcl_recv {
 
         if (req.method != "GET" && req.method != "HEAD") {
-            return (pipe);
+            return (synth(405, "Method Not Allowed"));
         }
         if (req.restarts == 0) {
             set req.backend_hint = arbutus;
